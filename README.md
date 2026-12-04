@@ -1,5 +1,5 @@
 
-# Hey, I'm Shad 👋
+# Hey, I'm Shad Tech👋
 
 ### Full-Stack Developer | Software Engineer | Digital Entrepreneur
 
